@@ -21,6 +21,7 @@ This repository contains Jupyter notebooks, datasets, and supporting scripts for
 ## Lecture notebooks
 
 - Week 1: [Understanding Data (Types, Structure, and Visual Insight)](https://colab.research.google.com/github/cdrovandi/MXB107-Notebooks/blob/main/notebooks/lectures/Lecture_Week_1.ipynb)
+- Week 2: [Summarising Data (Centre, Spread, and Shape)](https://colab.research.google.com/github/cdrovandi/MXB107-Notebooks/blob/main/notebooks/lectures/Lecture_Week_2.ipynb)
 
 Feel free to explore and modify the materials for your own learning.
 
