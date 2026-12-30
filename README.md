@@ -1,6 +1,8 @@
 # Welcome to MXB107: Probability and Statistics
 
-This repository contains Jupyter notebooks, datasets, and supporting scripts for the weekly workshops of MXB107 (A.Y. 2025). Some of the content is adapted from materials used in previous years of MXB107.
+This repository contains Jupyter notebooks, datasets, and supporting scripts for the weekly lectures and workshops of MXB107 (A.Y. 2027). Some of the content is adapted from materials used in previous years of MXB107.
+
+## Workshop notebooks
 
 - Week 0: [R Review](https://colab.research.google.com/github/cdrovandi/MXB107-Notebooks/blob/main/notebooks/workshops/Week_0.ipynb)
 - Week 1: [Data Wrangling and Visualisation in R](https://colab.research.google.com/github/cdrovandi/MXB107-Notebooks/blob/main/notebooks/workshops/Week_1.ipynb)
@@ -16,6 +18,10 @@ This repository contains Jupyter notebooks, datasets, and supporting scripts for
 - Week 11: [Simple Linear Regression](https://colab.research.google.com/github/cdrovandi/MXB107-Notebooks/blob/main/notebooks/workshops/Week_11.ipynb)
 - Week 12: [Categorical Data Analysis](https://colab.research.google.com/github/cdrovandi/MXB107-Notebooks/blob/main/notebooks/workshops/Week_12.ipynb)
   
+## Lecture notebooks
+
+- Week 1: [Understanding Data (Types, Structure, and Visual Insight)](https://colab.research.google.com/github/cdrovandi/MXB107-Notebooks/blob/main/notebooks/lectures/Lecture_Week_1.ipynb)
+
 Feel free to explore and modify the materials for your own learning.
 
-📩 For questions or to report errors, contact **`nguyem39@qut.edu.au`**.
+📩 For questions or to report errors, contact **`c.drovandi@qut.edu.au`**.
