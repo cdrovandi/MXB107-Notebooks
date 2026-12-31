@@ -24,6 +24,7 @@ This repository contains Jupyter notebooks, datasets, and supporting scripts for
 - Week 2: [Summarising Data (Centre, Spread, and Shape)](https://colab.research.google.com/github/cdrovandi/MXB107-Notebooks/blob/main/notebooks/lectures/Lecture_Week_2.ipynb)
 - Week 3: [Probability Basics (Events, Rules, and Uncertainty)](https://colab.research.google.com/github/cdrovandi/MXB107-Notebooks/blob/main/notebooks/lectures/Lecture_Week_3.ipynb)
 - Week 5: [Random Variables and Distributions (From Outcomes to Models)](https://colab.research.google.com/github/cdrovandi/MXB107-Notebooks/blob/main/notebooks/lectures/Lecture_Week_5.ipynb)
+- Week 6: [Discrete Probability Models (Binary Outcomes and Event Counts)](https://colab.research.google.com/github/cdrovandi/MXB107-Notebooks/blob/main/notebooks/lectures/Lecture_Week_6.ipynb)
 
 Feel free to explore and modify the materials for your own learning.
 
