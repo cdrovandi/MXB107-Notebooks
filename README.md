@@ -27,6 +27,7 @@ This repository contains Jupyter notebooks, datasets, and supporting scripts for
 - Week 6: [Discrete Probability Models (Binary Outcomes and Event Counts)](https://colab.research.google.com/github/cdrovandi/MXB107-Notebooks/blob/main/notebooks/lectures/Lecture_Week_6.ipynb)
 - Week 7: [Continuous Probability Models (Time, Measurement and Normality)](https://colab.research.google.com/github/cdrovandi/MXB107-Notebooks/blob/main/notebooks/lectures/Lecture_Week_7.ipynb)
 - Week 8: [Why Averages Become Normal (Central Limit Theorem and Sampling Distributions)](https://colab.research.google.com/github/cdrovandi/MXB107-Notebooks/blob/main/notebooks/lectures/Lecture_Week_8.ipynb)
+- Week 9: [Estimating Population Quantities from Samples](https://colab.research.google.com/github/cdrovandi/MXB107-Notebooks/blob/main/notebooks/lectures/Lecture_Week_9.ipynb)
 
 Feel free to explore and modify the materials for your own learning.
 
