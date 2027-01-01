@@ -29,6 +29,7 @@ This repository contains Jupyter notebooks, datasets, and supporting scripts for
 - Week 8: [Why Averages Become Normal (Central Limit Theorem and Sampling Distributions)](https://colab.research.google.com/github/cdrovandi/MXB107-Notebooks/blob/main/notebooks/lectures/Lecture_Week_8.ipynb)
 - Week 9: [Estimating Population Quantities from Samples](https://colab.research.google.com/github/cdrovandi/MXB107-Notebooks/blob/main/notebooks/lectures/Lecture_Week_9.ipynb)
 - Week 10: [Hypothesis Testing for Large Samples (Means and Proportions)](https://colab.research.google.com/github/cdrovandi/MXB107-Notebooks/blob/main/notebooks/lectures/Lecture_Week_10.ipynb)
+- Week 11: [Inference for Small Samples (t-Distribution and Paired Data)](https://colab.research.google.com/github/cdrovandi/MXB107-Notebooks/blob/main/notebooks/lectures/Lecture_Week_11.ipynb)
 
 Feel free to explore and modify the materials for your own learning.
 
